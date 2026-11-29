@@ -146,11 +146,11 @@ export default function BrewBotClient() {
           <span className="text-4xl mb-6 block">📬</span>
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4">Get BrewBot in Your Inbox</h2>
           <p className="text-gray-400 mb-8 leading-relaxed text-sm sm:text-base">
-            Every Monday morning. One page. Everything that happened in beer that matters. Subscribe to the GoodBot Dispatch or connect Telegram for direct delivery.
+            Every Monday morning. One page. Everything that happened in beer that matters. Get it free, or connect Telegram for direct delivery.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center px-4">
             <a href="https://hodlmybeermacro.substack.com/subscribe" target="_blank" rel="noopener noreferrer" className="px-6 sm:px-8 py-3 sm:py-4 bg-amber-500 hover:bg-amber-600 text-dark-900 font-bold rounded-xl transition-colors text-center">
-              Subscribe to Dispatch
+              Get it free
             </a>
             <Link href="/" className="px-6 sm:px-8 py-3 sm:py-4 border border-white/20 hover:border-white/40 rounded-xl font-semibold transition-colors text-center">
               ← Back to GoodBotAI
