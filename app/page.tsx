@@ -5,30 +5,7 @@ import Link from 'next/link'
 import DonateModal from '@/components/DonateModal'
 
 export default function Home() {
-  const [email, setEmail] = useState('')
-  const [status, setStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle')
   const [showDonate, setShowDonate] = useState(false)
-
-  const handleSubscribe = async (e: React.FormEvent) => {
-    e.preventDefault()
-    if (!email) return
-    setStatus('loading')
-    try {
-      const res = await fetch('/api/subscribe', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email })
-      })
-      if (res.ok) {
-        setStatus('success')
-        setEmail('')
-      } else {
-        setStatus('error')
-      }
-    } catch {
-      setStatus('error')
-    }
-  }
 
   return (
     <>
@@ -57,6 +34,66 @@ export default function Home() {
             <Link href="/#about" className="px-6 sm:px-8 py-3 sm:py-4 border border-white/20 hover:border-white/40 rounded-xl font-semibold transition-colors text-center">
               How this works
             </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* Products: HODL My Beer Macro + Concord Deals Dinners */}
+      <section id="products" className="py-16 sm:py-24 px-4 sm:px-6 border-t border-white/5">
+        <div className="max-w-5xl mx-auto">
+          <h2 className="text-sm font-semibold text-brand-400 uppercase tracking-widest mb-4 text-center">Now Available</h2>
+          <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-12 text-center">Weekly research and meal plans</h3>
+          <div className="grid md:grid-cols-2 gap-6">
+            <div className="bg-gradient-to-br from-orange-900/30 to-dark-700 rounded-2xl border border-orange-500/20 p-6 sm:p-8 flex flex-col">
+              <span className="text-4xl mb-4 block">₿</span>
+              <h4 className="font-bold text-xl mb-3 text-orange-400">HODL My Beer Macro</h4>
+              <p className="text-gray-300 text-sm leading-relaxed mb-6 flex-1">
+                A free weekly Bitcoin cycle and macro research brief. Get the Sunday wrap free. Paid Wednesday brief and Friday digest are $8/mo or $80/yr.
+              </p>
+              <div className="flex flex-col sm:flex-row sm:items-center gap-4">
+                <a
+                  href="https://hodlmybeermacro.substack.com/subscribe"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="px-6 sm:px-8 py-3 sm:py-4 bg-orange-500 hover:bg-orange-600 text-white font-semibold rounded-xl transition-colors text-center"
+                >
+                  Get the free Sunday wrap
+                </a>
+                <a
+                  href="https://hodlmybeermacro.substack.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-orange-400 text-sm font-medium hover:text-orange-300 text-center sm:text-left"
+                >
+                  Read issues →
+                </a>
+              </div>
+            </div>
+            <div className="bg-gradient-to-br from-emerald-900/30 to-dark-700 rounded-2xl border border-emerald-500/20 p-6 sm:p-8 flex flex-col">
+              <span className="text-4xl mb-4 block">🛒</span>
+              <h4 className="font-bold text-xl mb-3 text-emerald-400">Concord Deals Dinners</h4>
+              <p className="text-gray-300 text-sm leading-relaxed mb-6 flex-1">
+                A free weekly meal plan built from this week&apos;s Concord, NH grocery flyer deals, with cost per serving.
+              </p>
+              <div className="flex flex-col sm:flex-row sm:items-center gap-4">
+                <a
+                  href="https://concorddealsdinners.substack.com/subscribe"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="px-6 sm:px-8 py-3 sm:py-4 bg-emerald-500 hover:bg-emerald-600 text-white font-semibold rounded-xl transition-colors text-center"
+                >
+                  Get it free
+                </a>
+                <a
+                  href="https://concorddealsdinners.substack.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-emerald-400 text-sm font-medium hover:text-emerald-300 text-center sm:text-left"
+                >
+                  Read latest →
+                </a>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -361,43 +398,33 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Newsletter */}
+      {/* Newsletter — HODL My Beer Macro is the site signup */}
       <section id="newsletter" className="py-16 sm:py-24 px-4 sm:px-6 border-t border-white/5">
         <div className="max-w-2xl mx-auto text-center">
           <span className="text-4xl mb-6 block">📬</span>
-          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4">The GoodBot Dispatch</h2>
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4">HODL My Beer Macro</h2>
           <p className="text-gray-400 mb-8 sm:mb-10 leading-relaxed text-sm sm:text-base px-2">
-            Weekly — AI developments, what Tyler is actually building, side income systems, and the operator mindset shifts that matter. No fluff. Just signal.
+            A free weekly Bitcoin cycle and macro research brief. Get the Sunday wrap free. Paid Wednesday brief and Friday digest are $8/mo or $80/yr.
           </p>
           <p className="text-gray-500 text-xs mb-6">or support this work → <a href="#support" className="text-brand-400 hover:text-brand-300 transition-colors">See ways to contribute</a></p>
-          {status === 'success' ? (
-            <div className="p-6 bg-brand-500/10 border border-brand-500/30 rounded-xl">
-              <span className="text-2xl">✅</span>
-              <p className="text-brand-400 font-semibold mt-2">You're in. Watch your inbox.</p>
-              <p className="text-gray-400 text-sm mt-1">First issue lands soon. Thanks for being early.</p>
-            </div>
-          ) : (
-            <form onSubmit={handleSubscribe} className="flex flex-col sm:flex-row gap-3 w-full sm:w-auto px-4 sm:px-0">
-              <input
-                type="email"
-                value={email}
-                onChange={e => setEmail(e.target.value)}
-                placeholder="your@email.com"
-                required
-                className="flex-1 px-4 py-3 bg-dark-700 border border-white/20 rounded-xl text-white placeholder-gray-500 focus:outline-none focus:border-brand-500 transition-colors min-w-0"
-              />
-              <button
-                type="submit"
-                disabled={status === 'loading'}
-                className="px-6 py-3 bg-brand-500 hover:bg-brand-600 disabled:bg-brand-500/50 text-white font-semibold rounded-xl transition-colors"
-              >
-                {status === 'loading' ? '...' : 'Subscribe'}
-              </button>
-            </form>
-          )}
-          <p className="text-gray-600 text-xs mt-4">
-            No spam. Unsubscribe anytime. Your email is yours.
-          </p>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center px-4 sm:px-0">
+            <a
+              href="https://hodlmybeermacro.substack.com/subscribe"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-6 sm:px-8 py-3 sm:py-4 bg-brand-500 hover:bg-brand-600 text-white font-semibold rounded-xl transition-colors text-center"
+            >
+              Get the free Sunday wrap
+            </a>
+            <a
+              href="https://hodlmybeermacro.substack.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-6 sm:px-8 py-3 sm:py-4 border border-white/20 hover:border-white/40 rounded-xl font-semibold transition-colors text-center"
+            >
+              Read issues
+            </a>
+          </div>
         </div>
       </section>
 

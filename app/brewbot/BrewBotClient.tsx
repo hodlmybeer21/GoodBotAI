@@ -149,7 +149,7 @@ export default function BrewBotClient() {
             Every Monday morning. One page. Everything that happened in beer that matters. Subscribe to the GoodBot Dispatch or connect Telegram for direct delivery.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center px-4">
-            <a href="/#newsletter" className="px-6 sm:px-8 py-3 sm:py-4 bg-amber-500 hover:bg-amber-600 text-dark-900 font-bold rounded-xl transition-colors text-center">
+            <a href="https://hodlmybeermacro.substack.com/subscribe" target="_blank" rel="noopener noreferrer" className="px-6 sm:px-8 py-3 sm:py-4 bg-amber-500 hover:bg-amber-600 text-dark-900 font-bold rounded-xl transition-colors text-center">
               Subscribe to Dispatch
             </a>
             <Link href="/" className="px-6 sm:px-8 py-3 sm:py-4 border border-white/20 hover:border-white/40 rounded-xl font-semibold transition-colors text-center">
