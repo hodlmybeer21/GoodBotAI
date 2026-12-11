@@ -41,6 +41,14 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
+      <head>
+        {/* Agentic Resource Discovery. The ARD manifest tells AI agents and
+            registries what this site offers and how to call it. The same
+            signal is sent as a `Link: rel="ard"` response header. */}
+        <link rel="ard" href="https://goodbotai.tech/.well-known/ard.json" type="application/json" />
+        {/* A plain-text description of the site for AI models to read. */}
+        <link rel="llms-txt" href="https://goodbotai.tech/llms.txt" type="text/plain" />
+      </head>
       <body className="min-h-screen flex flex-col">
         <Navbar />
         <main className="flex-1">

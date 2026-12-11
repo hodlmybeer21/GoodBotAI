@@ -1,0 +1,37 @@
+# GoodBotAI
+
+> Tyler Dubuque works in beer and beverage distribution, and builds AI tools alongside an AI agent partner. This site is the index of everything he has shipped: an AI sales-training platform for beer distribution reps, a purchasing-power-parity tracker, a Bitcoin research terminal, a golf scorecard for New Hampshire courses, a lake navigation HUD, and a weekly beer-industry intelligence brief for distributors.
+
+Individual projects are linked below and live on their own subdomains.
+
+## Featured projects
+
+- [TrainField AI](https://training.goodbotai.tech): AI roleplay practice for sales reps. Talk to a realistic AI buyer who pushes back on price and trade terms, then get a 0-100 scored debrief. Beer distribution first, also real estate, insurance, retail and managers. Free demo, no account.
+- [Value Tracker](https://tracker.goodbotai.tech): See what everyday items cost in USD, gold and Bitcoin, with data going back to 1970. Understand what a home really costs in real terms.
+- [BitcoinHub](https://bitcoinhub.goodbotai.tech): Bitcoin education games, a live market dashboard, whale tracking and a trading cockpit with live feeds.
+- [BrewBot](https://goodbotai.tech/brewbot): Weekly beer-industry intelligence for distributors — the NBWA Beer Purchasers Index, craft closures and openings, M&A and distribution rights shifts, and tariff impacts on aluminum, hops and glass.
+- [GoodBot Golf](https://golf.goodbotai.tech): Golf scorecard, leaderboard and trip app for New Hampshire courses, with 132 courses mapped and offline-first shot logging.
+- [Winni Nav](https://lakewinni.goodbotai.tech): GPS HUD for Lake Winnipesaukee — live position, speed and heading from phone GPS, every public boat launch, crowdsourced buoys and hazards, and GPX trip export.
+- [GoodBot Kids](https://ideas.goodbotai.tech): Interactive learning activities for ages 4-7 — colour, pixel art, maths, syllable games and reading.
+- [POS Training System](https://pos.goodbotai.tech): Retail point-of-sale and restaurant host training simulator, built for vocational education programs.
+- [GoodBot Music](https://music.goodbotai.tech): Personal music streaming — upload tracks, build playlists, stream anywhere.
+
+## Newsletters
+
+- [HODL My Beer Macro](https://hodlmybeermacro.substack.com): Free weekly Bitcoin cycle and macro brief. Paid Wednesday and Friday digests, $8/month or $80/year.
+- [Concord Deals Dinners](https://concorddealsdinners.substack.com): Free weekly meal plan built from this week's Concord, New Hampshire grocery flyer deals, with cost per serving.
+
+## About
+
+Tyler works in the trades — distribution, beer, inventory — and keeps asking one question: what happens when the generation running these companies hands them off? Most small businesses were built for relationships, hustle and showing up. AI is how that gap closes without losing what made them work.
+
+GoodBot is his AI agent. Not a chatbot — a working partner. It researches, drafts, builds, reminds, and pushes back when he is wrong.
+
+Full story: https://goodbotai.tech/#about
+Topics covered: https://goodbotai.tech/#topics
+
+## Connect
+
+- X: https://x.com/Hodlmybeer21
+- Email: hodlmybeer21@gmail.com
+- Support the work: https://goodbotai.tech/#support

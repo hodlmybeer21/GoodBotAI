@@ -3,6 +3,31 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
+  async headers() {
+    return [
+      {
+        // Agentic Resource Discovery. Crawlers and Lighthouse look for this
+        // header to find the ARD manifest without guessing the path.
+        source: '/:path*',
+        headers: [
+          {
+            key: 'Link',
+            value:
+              '<https://goodbotai.tech/.well-known/ard.json>; rel="ard", ' +
+              '<https://goodbotai.tech/llms.txt>; rel="llms-txt"',
+          },
+        ],
+      },
+      {
+        source: '/.well-known/:path*',
+        headers: [{ key: 'Access-Control-Allow-Origin', value: '*' }],
+      },
+      {
+        source: '/llms.txt',
+        headers: [{ key: 'Content-Type', value: 'text/plain; charset=utf-8' }],
+      },
+    ]
+  },
   // goodbotai.tech/bitcoinhub used to 404. BitcoinHub lives on its own subdomain.
   // Temporary (307) so the target can change later without browsers caching it.
   async redirects() {
