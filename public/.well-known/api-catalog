@@ -1,0 +1,24 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://goodbotai.tech/.well-known/api-catalog",
+      "item": [
+        {
+          "href": "https://training.goodbotai.tech/.well-known/openapi.json",
+          "rel": "service-desc",
+          "type": "application/vnd.oai.openapi+json;version=3.0"
+        },
+        {
+          "href": "https://goodbotai.tech/llms-full.txt",
+          "rel": "service-doc",
+          "type": "text/plain"
+        },
+        {
+          "href": "https://goodbotai.tech/status.json",
+          "rel": "status",
+          "type": "application/json"
+        }
+      ]
+    }
+  ]
+}

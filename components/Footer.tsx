@@ -22,6 +22,7 @@ export default function Footer() {
               <Link href="/#topics" className="hover:text-brand-400 transition-colors">Topics</Link>
               <Link href="/brewbot" className="hover:text-brand-400 transition-colors">BrewBot</Link>
               <Link href="/#newsletter" className="hover:text-brand-400 transition-colors">Newsletter</Link>
+              <Link href="/status" className="hover:text-brand-400 transition-colors">Status</Link>
             </div>
           </div>
           <div>

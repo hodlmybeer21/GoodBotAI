@@ -1,0 +1,85 @@
+# GoodBotAI — full reference
+
+> Tyler Dubuque works in beer and beverage distribution, and builds AI tools alongside an AI agent partner. This site is the index of everything he has shipped: an AI sales-training platform for beer distribution reps, a purchasing-power-parity tracker, a Bitcoin research terminal, a golf scorecard for New Hampshire courses, a lake navigation HUD, and a weekly beer-industry intelligence brief for distributors.
+
+This is the long version of https://goodbotai.tech/llms.txt. Read that first if you are only deciding whether this site is relevant.
+
+## The projects
+
+### TrainField AI — training.goodbotai.tech
+
+AI roleplay practice for sales reps. The rep picks a scenario, speaks or types their replies, and the AI character answers in role with real pushback on price, trade terms, delivery windows and timing. At the end, a 0-100 scored debrief with what worked, what to fix, coaching tips and the next drill to run.
+
+- Beer distribution first: grocery chain buyers, c-store account managers, bar and restaurant owners, beer and wine shop owners, district managers, route reps, and lost-account win-backs. Also real estate, insurance, retail, and manager and HR conversations.
+- Scores on Discovery, Objection Handling, Value Articulation, Confidence and Pacing, and Closing Technique. Manager conversations score on Listening, Empathy, Clarity, Policy-Safe Language and Next Steps.
+- Compliance guardrails are built in: the beer coach steers clear of tied-house trouble, the real estate coach stays fair-housing safe, the insurance coach never suggests promising coverage or a claim outcome, and the manager coach scores policy-safe language.
+- Free demo with no account and no card. Paid plans: Solo $19/month, Small Team $79/month for 5 seats, Team $199/month for 15 seats.
+- API: `POST /api/groq` to run a roleplay turn, `POST /api/analyze` to score a conversation. Both work without an account. Full description at https://training.goodbotai.tech/.well-known/openapi.json.
+
+### Value Tracker — tracker.goodbotai.tech
+
+Purchasing-power-parity tracker. See what everyday items cost in USD, gold and Bitcoin, with data going back to 1970. Understand what a home really costs in real terms rather than in nominal dollars.
+
+### BitcoinHub — bitcoinhub.goodbotai.tech
+
+Bitcoin education games, a live market dashboard, real-time BTC market data, whale tracking, and a trading cockpit with 14 live feeds. Donations accepted at /donate.
+
+### BrewBot — goodbotai.tech/brewbot
+
+Weekly beer-industry intelligence for distributors, built from live trade feeds. Tracks the NBWA Beer Purchasers Index, craft brewery closures and openings, M&A and distribution rights shifts, and tariff impacts on aluminum, hops and glass. The first live run gathered 115 headlines across three sources.
+
+### GoodBot Golf — golf.goodbotai.tech
+
+Golf scorecard, leaderboard and trip app for New Hampshire courses. 132 courses mapped with 17,000+ OpenStreetMap features covering fairways, greens, bunkers and tees. Per-hole shot log with club distance tracking, a club bag with user-managed distances, trip and round scoring, and offline-first localStorage persistence.
+
+### Winni Nav — lakewinni.goodbotai.tech
+
+A GPS HUD for Lake Winnipesaukee. Live position from phone GPS at roughly 3 metre accuracy, speed and heading, every public boat launch, crowdsourced buoys and hazards, NH GRANIT bathymetry as reference only, a rescue helper, and GPX trip export. Built in a day because Tyler needed it for his own lake.
+
+### GoodBot Kids — ideas.goodbotai.tech
+
+An interactive learning platform for ages 4-7. Colour Lab, Pixel Canvas, Math Lab, Syllable Scooper, Mad Libs and ReadAlong. Every activity is framed as a game.
+
+### POS Training System — pos.goodbotai.tech
+
+A retail point-of-sale and restaurant host training simulator. 105 products, cash, card, gift and split payments, a visual restaurant floor plan with 21 tables, waitlist management, and a course-by-course ordering system. Built free for vocational education programs, including special-needs training.
+
+### GoodBot Music — music.goodbotai.tech
+
+Personal music streaming. Upload your own tracks, build playlists, stream anywhere.
+
+## Newsletters
+
+### HODL My Beer Macro — hodlmybeermacro.substack.com
+
+A free weekly Bitcoin cycle and macro research brief from a New Hampshire beer guy. The Sunday wrap is free. The paid Wednesday brief and Friday digest are $8/month or $80/year. Covers the four-year cycle, macro and Fourth Turning notes.
+
+### Concord Deals Dinners — concorddealsdinners.substack.com
+
+A free weekly meal plan built from this week's Concord, New Hampshire grocery flyer deals, with cost per serving and recipes. Built from the same data that powers the NH Cart app.
+
+## About Tyler
+
+Tyler works in the trades — distribution, beer, inventory — and keeps asking one question: what happens when the generation running these companies hands them off? Most small businesses were built for relationships, hustle and showing up. AI is how that gap closes without losing what made them work.
+
+He is a Technology Innovator at Bellavance Beverage, a New Hampshire beer distributor, and owns the AI direction there.
+
+## About GoodBot
+
+GoodBot is Tyler's AI agent. Not a chatbot — a working partner. It researches, drafts, builds, reminds, and pushes back when he is wrong. Together they are documenting what human plus AI can actually ship.
+
+## Agent discovery
+
+- ARD manifest: https://goodbotai.tech/.well-known/ard.json
+- API catalog: https://goodbotai.tech/.well-known/api-catalog
+- Plain-text summary: https://goodbotai.tech/llms.txt
+- Expanded reference: https://goodbotai.tech/llms-full.txt
+- Status: https://goodbotai.tech/status
+
+## Connect
+
+- X: https://x.com/Hodlmybeer21
+- Email: hodlmybeer21@gmail.com
+- Support the work: https://goodbotai.tech/#support
+
+All personas, businesses and accounts named in any of these projects are fictional and are not affiliated with any real company.
