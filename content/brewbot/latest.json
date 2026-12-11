@@ -1,0 +1,175 @@
+{
+  "week": "December 11, 2026",
+  "generatedAt": "2026-12-11T18:46:58.361097+00:00",
+  "sources": 3,
+  "sourceNames": [
+    "Brewbound",
+    "Brewers Association",
+    "Google News"
+  ],
+  "headlinesScanned": 115,
+  "themes": [
+    {
+      "label": "NBWA Beer Purchasers Index",
+      "emoji": "\ud83d\udcc8",
+      "count": 1,
+      "headlines": [
+        {
+          "title": "November Beer Purchasers\u2019 Index Delivers Improvement in At-Risk Inventory, Contraction Across All Segments",
+          "link": "https://www.brewbound.com/news/november-beer-purchasers-index-delivers-improvement-in-at-risk-inventory-contraction-across-all-segments",
+          "source": "Brewbound"
+        }
+      ]
+    },
+    {
+      "label": "Craft Closures & Openings",
+      "emoji": "\ud83c\udfed",
+      "count": 6,
+      "headlines": [
+        {
+          "title": "Sturbridge craft brewery to close at end of year: \u2018We\u2019re here until the beer runs out\u2019 - The Boston Globe",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcnhPZXpJUkFsOTlHTk9TNkYwWi1MTk4xVTdrTzdmdERTcTF3S2RscU04a3ZEVUpsTzFxejJ3bkVMUnZHc2hqVk40U0ZSYzFrMFBwb1l1TGJRUy1uT1pmQkhfVXdZb2JUWFFrRWs3dzBUU1QwZDJrcUhqMllSY1BHdldVS0N5SUduMlBZcw?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "Zaftig Brewing Co. to close after 13 years in business - The Columbus Dispatch",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSkVnWDJHaV9zV196bUFWamZzTjFtRHdEQ1JtdmY2bjEtSmMtNzNoSlhSWU9VbUFwUDY5Z0MtOHRHeWFaclRwZzZvVDliVktxRnQ2a3dEbDItRVlCeGtBckNHQTBQUlgtOUpfYVhkZzhXMndRaGhDWTByVktXU3VRZWNuY056c09YeE01QmNvTGk4SVlkYUl3d2hsaHlzOHZiWF9qYVZRMWpQWk53ZHBXVm1EM1U0OUo1UFE?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "Massachusetts brewery closing after less than 10 years in historic mill - NewsBreak: Local News Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWFd4cElNd25hcXJFYWZUQW5pdnRFQm9jMEJ1TjlzeHJHbkpmbnV3YTdwWDJHTHJlT0x2QjVkc0hWbVV0aHpIUHp0SnI1MTBueVRMTEFFXzVQZXFQU211RHFWMVVremdTdUdIdGdLYjBSS2NLMFVzT0pPbDR6bFpfQW8yTGlNLUxrWkRNMEwyWmF1aEl1elBUY0wwd01xMHpWNWNXU3pVZUNZQ1czdWF3NUtleXJtOW5ONE1CaUdRWlVvcWoyWXRzWlBZZUJmVFNBSEtQWg?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "An Award-Winning Indianapolis Brewery Is Closing After 13 Years. It's Part of a Growing Trend - Inc.com",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaFoxRWhZVTFCNloxbS1UcnJ0bDZoUHVnRUNjWVhUcnJaR3JXakd3OXEwQkJrVTFRek5uZWVsZms4a3Etc1Vjb0lLYVhPbUNmU0ZNYU8zajlyanA3alNLdnBhV2E3QnJtUjhIUWMtbjk2TlBpajc2Z3NhT0ZROXA3bVBlRXpMRC1iaU9PMWpPRjhTVktPVnhua2VxZlBtWVJkSUszUVNLaHYwR0xu?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "Griffith's Wildrose Brewing to Close After 11 Years in Business - Hoodline",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZmxYUzdLMjM0M2Y5bUNEa0RRb2Y5ay1ZeEtCNVZOa3NHUjB0NTNpcXRaX0hUaU1WaWIzUnJPVGxtRHg4M0hRcHYyNzlMUGQ0Y1EzbVlHNmFnVFNjNTZvcnFoUDNRZ0ZzYlk5YU8tNFFIOFJZTHpLSjREWjBQUDViMURFa1BYTmd5Si1mNDl4SXR3LXdQX2FTVA?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "Bankrupt Maryland brewery Heavy Seas still seeking buyer - NewsBreak: Local News Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeHRGRURFdlZYOWdreEdHc1FKSnpLejFkcHBkVXVjVDZSR1QwQzlOd3VRQTUxejVhVXZyMWVaekhNSXp6dkVTLTRXLVdGOGFIZmx1VWw3WmozU3hQT3ZuejRMczEzMmg4SlY4SnlRLTExQ2s3Q0NFVnEzSmRlWEFqc2ZJWmhrVFM1RGxjVngycXFxRGRiSmtDeHFNQUZrZEhZQndMV3dPT0pMZnExRjBuM1htQktCcE9yNzBFMF9FSDI?oc=5",
+          "source": "Google News"
+        }
+      ]
+    },
+    {
+      "label": "M&A and Distribution Rights",
+      "emoji": "\ud83e\udd1d",
+      "count": 6,
+      "headlines": [
+        {
+          "title": "Czech Brewer Budvar Brews More Than 200 Million Liters of Beer in a Year for the First Time - Vinetur",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdGdUZnVSRDBtNVlOLVUxb21zQndkRmV2TEpycjZnZWJ0OXBSR2h3akx6TDRVY1ctZ0REbzBrYUg3X0p6dVRmR1hTeDNDUC1IcTJhOUZFOEcxU1l5T1QzTFNsbXoycDBYaGlrRW1BbkhjR0pfYUtKNTdMVU82NUhmVVljNy1BYlBFWTNaa013ZDZDXzNVRFZIdGVOd1FyaUhjck40X18wZE5CbzRTbEV0YXgyLWhkdzQyLWVTbkV3VlB4LUh6T3BMYURNTDFkakpIVENaUNIB2gFBVV95cUxNOGZHTDYySHA4MUxYZmhuT3dHbTByRTVGa08wd2dmRlR0bEhBZ3FPeWRYU2s5YjRwbVcxYzZwbnpvQTQ5aFdlbkVOMDQ4TGY0bzB6V2V4c081bGVCQ1FJU0JTOXVJNi01MmJBb2VyNVdxY0oyUUdXQjdtZXV6T3BsRHg3MXFpT19YY2IzQ2ZLc3VLRnY2VXV4Q09rdHExSUpsOWRQQWt1YWVsbVc3YUUzaG5IQmNVVHk1T1k5QlVqMXpOYzhiS2F1OUctazJfcFlDcGVBOThtOXZNZw?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "Average Gross Profit From Beer Fell 5% at U.S. Craft Breweries From 2024 to 2026 - Vinetur",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUjNueXpTWkk5cFM5ZFBJRDZxakJ0UW9WMXZ4eUFRQ05SY2dzc1l3a1lsdDF5eWFsUmJrcGNrbXZqdTc4N05JWGF6d1BWWWFxWUctYVJhQWV4Z285WjlJbzRHS1praXNLUllVYWtZandjV0EwZEJGUF9rOHRMbjhOalFpOE85QjMxcUdNdWoyeWprampKYzVycTBJQ2U0WFdwb0FBeGozVndUaHJBYWU3YUg0a19sT1ZNRXFqTENKUkdrZ9IBxwFBVV95cUxNalU4UnBPd2IwTlJ3dXdiVTAtdEw0QklRNVVseFhuTk9wWkU3Y2ZiczJSTTN5d3lCbEJwaWZ1T3pGeW1rSGN0U1hZY2M1aXVwYjNpc0lPci1BSWdleFVNbGEwcEZCRUs4TVNhV3hmcWNxeUhHVlRZRUZXSDg1YTI4MWtJSm8zcG5xXzU4NXpDS0RBTDd0VkFlUmFvdzUzanprTWs1cThoTGtDSlZ6VFhuc3pnOWZObEk0SWsxMDQ3bmlITzI0Xzhz?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "Navigating The Reshuffled Distribution Market - Brewbound",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbzB6ejFIN0xUZkliM3FQMERPaEYyaURkRUdfQ0xhYWpmYXdOcFhVZEhTazBWRGdDY0JfR2ZXVzFEdXlaeTJIU0JKVmg2bEtNdkNMSGFtaUp3Wi1TTFBYc1lKMl9MYVg5MnJnZzFXWHR4bWFfOHo4cEs0RHVQZ2hNVTViMEY?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "American Rebel Light Beer Replenishes Inventory to Support 18-State Distribution Network - ACCESS Newswire",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTVFmbnNMUWttRl9HNnY5VFNYY2pyQmg2cGdZN3czQTNsUE1xbU40UEJZQUFCX3FmR2pUWlhNX3QyREQxRG5uNFN1Njk1aUhaWnExWGFQV3pnQjNaTGJvUUtwcHIyT2FqZ2MwX1otZS1nR3ZlMkdLWWxWM0VMQlNWNktqY3hCWm9uSUhRUVh6SktNLU9fcmxBekphMlBIaTdzTGMyMTlBQkRLZXFoUWE5TUIxY2FrcVdiYWxXN09XZG1zR0Z0UlBiR1pfeFFwU1VxaGJycUJRd1RyZ2hCN3Z2TVFETkw?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "Press Clips: NA Beer Moves, NY\u2019s Big Ditch Acquires 2 Buffalo Brands and The Pitfalls of the Alix Earle Effect",
+          "link": "https://www.brewbound.com/news/press-clips-na-beer-moves-nys-big-ditch-acquires-2-buffalo-brands-and-the-pitfalls-of-the-alix-earle-effect",
+          "source": "Brewbound"
+        },
+        {
+          "title": "Herita USA Will Move Its New York Wine Distribution to Manhattan Beer - Vinetur",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdjNtRTJkdC1pM2x0bk83NEFVX0xhNmhvU1Z6cy1FeE0wZ1pjVDZFNXdkNHJhajRHWnIyLXAzTDEwNGx1TWpJRm1vanVDUlFxYlZNMEN2MWs5aTRnMVh1SnB6Z195WUlZSEx6QVg3Y3MzNXVwS3k3NVo1c05WSXVyckJBem8zbXRONmt4cDczOE04RFM2X3RrWktwdm9qSnlIU0NWVjN3UUYyLXc3cVlYeGJoTGNqcjDSAbwBQVVfeXFMT1ZaeWlrUUpZZkptSTVNTzZBaGZDOHFQUjlZTkxXYkVtemctVzJRYXNIdGNldURzby1IaUx1T0Y1dHpSSk5OcVNjblYwZExSbzZaQzBRaUhzb0VzcnVoYlktSWRBbzZ1REtsb2RqWDIyMjJ5MmxhaEtFRml0ODUwRjBEUHNoQUFoS0pBY2FmUHdXS1M5N0ROWlNzX2N2Q2FMb05aY0JaTTlVMW0xekVJM2taVWJhdElyeVYzdjU?oc=5",
+          "source": "Google News"
+        }
+      ]
+    },
+    {
+      "label": "Tariffs and Input Costs",
+      "emoji": "\ud83d\udcb0",
+      "count": 6,
+      "headlines": [
+        {
+          "title": "Stout Market Size, Share Forecast 2036 - Fact.MR",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFByYi16bFBCZF9OVEFDdC1sZ2U5NDJldVk0cnpLRkViSGZ6a0hoMXlBVlUwYjRPV0VTbE1QWVo0Tm42NjUwLXVBZVVMc3djYTdZSm12Rg?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "Odisha CM Mohan Charan Majhi Rules Out New Liquor Shops Following Balasore Toxic Liquor Tragedy - Aabkari Times",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObU0zM2hGVXlYSUZ4eFdOdFJKRzd1R0NJRl9yNkN6UGQ0NjhLVGFvdEkyNU5aOHJzN2JtYUc4YWxwYS1lcEI3bTNrUk03dmlMS0RVd29YWWtHdlRoUE1NRHpBN1Y1MVZoOC1MNk1zTDF0cUZ3c1JNOVlCRDhfdFJpVEE4aXp0LVFERzY1MmdOa3o0S3d1OVZibzdSNkF0SDRmZTR6TEtiY09OWGZB?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "U.S. Proposes New Tariffs on Imports From 14 Trading Partners - Vinetur",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd1hQd2FTNmstODZKbEcxa3dhczhZU2R4eUtDZG0tcDllLVktYngwU0pSTWRzcDdSbldWOHJBcFo4SjNkT3NZamFKb25BSVVXeXNBYU5qUmZWZV83cU5xSXlwcnMtVUdSM1VKZUNUM2VkWVlyLW52NXJqUm5KU2dwZEFreXNUOGo1MmJxc1p0SEd0SnBXZlJLWHRRaFRHMl9ka1Z1RXpvcXdUZ9IBrwFBVV95cUxPMEI5X1h0bS13NU5xU3lvVUJ1dG9BVWpBZzJSbEl2TzhwbnI3bDZQeENuS045UjdEdEg0QVJZbFFlbm1XVlFnQ3BfbDZKSHAyUWRXRUlkYnA3bTl5ZmpQR3dETGx6QXdIVVpXNDdsdFVJODMzeUdJSERyZklTWEhuZjNrN2tIcVhmdTFaNFZXMVlqZ0tOQkQ2bUZlTFpCdkpSaEtVSXRRbXhBZW1FNjlr?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "Aluminum premium acts as a penalty on US businesses | Opinion - Milwaukee Journal Sentinel",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMy1Lcnd3aklCUG9rTFdydndFZ01YekJJZE1VRmZsU1d2dnBjbFZ5c0RXNVhGblh1VkJISUVnMHFrQlVRTlJZX21Cbnd4TFQtQm5qVkJaRTlUR3pxTE5YUGYzZnVORTViUzZjNnBxNW1Qb1JpRk52eWxsN2VfYzdRRk5EZjRwQlhZNDliQmdMczZnVXVTT3l2VmpqMW1TdmUtMmZHZW1IbmxSN3NSb0tTOHhPSVFKSDdsUFl3b1l2Y08wZm4zejAxek5tczJyU0s1djM4VHBHWWdiajRRMUZWeVpkcW1XX0ZObkhGUkpB?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "Rising packaging costs burden Swiss breweries - packaging journal",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQzRfUGhLLUwyem1pU1I2V21fTXZxWFJnTmk4bDUzS0d5dEg5eVNFQVBHdFVNR3ZtUy1UaDF0RUJ1TjE0RWlHLXMxQ2FHeENfRFNCSmZsbWN2WjZjSjYtSFJpOTZQOF93b0F6bm5qLVFvdjJ2RTE5WFgzVU1kWmU5TkppLVU?oc=5",
+          "source": "Google News"
+        },
+        {
+          "title": "The Best Growler | Reviews by Wirecutter - The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kelJMRnY3T3RwWFpoYnFaOFJaWmdBY1JkamIwaVd2YkZZVjF5eFYtWDR1XzBBNmdxMkd1Z2VkUDlnX3lEYk4wU1JUSUVmeUlPUXctOEpydXhCUTdEU3hlaWQwWG10Y2c?oc=5",
+          "source": "Google News"
+        }
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Sturbridge craft brewery to close at end of year: \u2018We\u2019re here until the beer runs out\u2019 - The Boston Globe",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcnhPZXpJUkFsOTlHTk9TNkYwWi1MTk4xVTdrTzdmdERTcTF3S2RscU04a3ZEVUpsTzFxejJ3bkVMUnZHc2hqVk40U0ZSYzFrMFBwb1l1TGJRUy1uT1pmQkhfVXdZb2JUWFFrRWs3dzBUU1QwZDJrcUhqMllSY1BHdldVS0N5SUduMlBZcw?oc=5",
+      "source": "Google News",
+      "theme": "Craft Closures & Openings"
+    },
+    {
+      "title": "Zaftig Brewing Co. to close after 13 years in business - The Columbus Dispatch",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSkVnWDJHaV9zV196bUFWamZzTjFtRHdEQ1JtdmY2bjEtSmMtNzNoSlhSWU9VbUFwUDY5Z0MtOHRHeWFaclRwZzZvVDliVktxRnQ2a3dEbDItRVlCeGtBckNHQTBQUlgtOUpfYVhkZzhXMndRaGhDWTByVktXU3VRZWNuY056c09YeE01QmNvTGk4SVlkYUl3d2hsaHlzOHZiWF9qYVZRMWpQWk53ZHBXVm1EM1U0OUo1UFE?oc=5",
+      "source": "Google News",
+      "theme": "Craft Closures & Openings"
+    },
+    {
+      "title": "Massachusetts brewery closing after less than 10 years in historic mill - NewsBreak: Local News Alerts",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWFd4cElNd25hcXJFYWZUQW5pdnRFQm9jMEJ1TjlzeHJHbkpmbnV3YTdwWDJHTHJlT0x2QjVkc0hWbVV0aHpIUHp0SnI1MTBueVRMTEFFXzVQZXFQU211RHFWMVVremdTdUdIdGdLYjBSS2NLMFVzT0pPbDR6bFpfQW8yTGlNLUxrWkRNMEwyWmF1aEl1elBUY0wwd01xMHpWNWNXU3pVZUNZQ1czdWF3NUtleXJtOW5ONE1CaUdRWlVvcWoyWXRzWlBZZUJmVFNBSEtQWg?oc=5",
+      "source": "Google News",
+      "theme": "Craft Closures & Openings"
+    },
+    {
+      "title": "An Award-Winning Indianapolis Brewery Is Closing After 13 Years. It's Part of a Growing Trend - Inc.com",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaFoxRWhZVTFCNloxbS1UcnJ0bDZoUHVnRUNjWVhUcnJaR3JXakd3OXEwQkJrVTFRek5uZWVsZms4a3Etc1Vjb0lLYVhPbUNmU0ZNYU8zajlyanA3alNLdnBhV2E3QnJtUjhIUWMtbjk2TlBpajc2Z3NhT0ZROXA3bVBlRXpMRC1iaU9PMWpPRjhTVktPVnhua2VxZlBtWVJkSUszUVNLaHYwR0xu?oc=5",
+      "source": "Google News",
+      "theme": "Craft Closures & Openings"
+    },
+    {
+      "title": "Griffith's Wildrose Brewing to Close After 11 Years in Business - Hoodline",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZmxYUzdLMjM0M2Y5bUNEa0RRb2Y5ay1ZeEtCNVZOa3NHUjB0NTNpcXRaX0hUaU1WaWIzUnJPVGxtRHg4M0hRcHYyNzlMUGQ0Y1EzbVlHNmFnVFNjNTZvcnFoUDNRZ0ZzYlk5YU8tNFFIOFJZTHpLSjREWjBQUDViMURFa1BYTmd5Si1mNDl4SXR3LXdQX2FTVA?oc=5",
+      "source": "Google News",
+      "theme": "Craft Closures & Openings"
+    },
+    {
+      "title": "Czech Brewer Budvar Brews More Than 200 Million Liters of Beer in a Year for the First Time - Vinetur",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdGdUZnVSRDBtNVlOLVUxb21zQndkRmV2TEpycjZnZWJ0OXBSR2h3akx6TDRVY1ctZ0REbzBrYUg3X0p6dVRmR1hTeDNDUC1IcTJhOUZFOEcxU1l5T1QzTFNsbXoycDBYaGlrRW1BbkhjR0pfYUtKNTdMVU82NUhmVVljNy1BYlBFWTNaa013ZDZDXzNVRFZIdGVOd1FyaUhjck40X18wZE5CbzRTbEV0YXgyLWhkdzQyLWVTbkV3VlB4LUh6T3BMYURNTDFkakpIVENaUNIB2gFBVV95cUxNOGZHTDYySHA4MUxYZmhuT3dHbTByRTVGa08wd2dmRlR0bEhBZ3FPeWRYU2s5YjRwbVcxYzZwbnpvQTQ5aFdlbkVOMDQ4TGY0bzB6V2V4c081bGVCQ1FJU0JTOXVJNi01MmJBb2VyNVdxY0oyUUdXQjdtZXV6T3BsRHg3MXFpT19YY2IzQ2ZLc3VLRnY2VXV4Q09rdHExSUpsOWRQQWt1YWVsbVc3YUUzaG5IQmNVVHk1T1k5QlVqMXpOYzhiS2F1OUctazJfcFlDcGVBOThtOXZNZw?oc=5",
+      "source": "Google News",
+      "theme": "M&A and Distribution Rights"
+    }
+  ],
+  "notes": "Built from live trade feeds. Headlines are linked to the source publication."
+}
