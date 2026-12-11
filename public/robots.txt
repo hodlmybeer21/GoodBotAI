@@ -1,4 +1,69 @@
+# GoodBotAI — https://goodbotai.tech
+#
+# Content-Signal states a preference for how crawlers may use the content.
+# The policy is Cloudflare's, published under CC0 in September 2025.
+#
+# search=yes     — index and link normally.
+# ai-input=yes   — allow grounding a generative answer on these pages.
+# ai-train=no    — do not use these pages to train or fine-tune a model.
+#
+# The umbrella site is the index of Tyler's projects. Being quoted by an AI
+# assistant is how people discover them now.
+
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Content-Usage: train-ai=n
 Allow: /
+
+# Search and answer engines. These are welcome.
+User-agent: GPTBot
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+
+User-agent: OAI-SearchBot
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+
+User-agent: ChatGPT-User
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+
+User-agent: ClaudeBot
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+
+User-agent: Claude-User
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+
+User-agent: PerplexityBot
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+
+User-agent: Google-Extended
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+
+User-agent: Applebot-Extended
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+
+User-agent: meta-externalagent
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+
+# Bulk training crawlers.
+User-agent: CCBot
+Content-Signal: search=no, ai-input=no, ai-train=no
+Content-Usage: train-ai=n
+Disallow: /
+
+User-agent: Bytespider
+Content-Signal: search=no, ai-input=no, ai-train=no
+Disallow: /
+
+User-agent: Diffbot
+Content-Signal: search=no, ai-input=no, ai-train=no
+Disallow: /
 
 Sitemap: https://goodbotai.tech/sitemap.xml

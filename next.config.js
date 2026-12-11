@@ -13,8 +13,8 @@ const nextConfig = {
           {
             key: 'Link',
             value:
-              '<https://goodbotai.tech/.well-known/ard.json>; rel="ard", ' +
-              '<https://goodbotai.tech/llms.txt>; rel="llms-txt"',
+              '</llms.txt>; rel="llms-txt", ' +
+              '<https://goodbotai.tech/.well-known/ard.json>; rel="ard"',
           },
         ],
       },
