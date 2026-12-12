@@ -1,42 +1,13 @@
 import type { Metadata } from 'next'
-import { promises as fs } from 'fs'
-import path from 'path'
 import BrewBotClient from './BrewBotClient'
-import { EMPTY_REPORT, type BrewBotReport } from '@/lib/brewbot'
-
+import { report, url } from '@/lib/brewbot'
 export const metadata: Metadata = {
-  title: 'BrewBot — Beer Industry Intelligence | GoodBotAI',
-  description: 'BrewBot scans NBWA data, trade publications, and craft beer news — delivered every Monday as a concise executive summary for distributors and industry professionals.',
-  metadataBase: new URL('https://goodbotai.tech'),
+  title: 'BrewBot — Weekly Beer Distributor Brief | GoodBotAI',
+  description: 'Beer trade reporting paired with practical checks for wholesale sales, purchasing and operations teams. Read the latest edition or follow the free RSS feed.',
+  alternates: {canonical:url,types:{'application/rss+xml':url+'/feed.xml'}},
 }
-
-// Rendered per request, not at build time. The report file is replaced every
-// week; a prerendered page would keep showing the version from the last
-// build until the next deploy happened to trigger.
 export const dynamic = 'force-dynamic'
-export const revalidate = 0
-
-/**
- * The report is a JSON file written weekly by scripts/build_brewbot_report.py
- * and committed to the repo. Reading it at request time (with a short cache)
- * means the page always shows a real, dated report.
- *
- * If the file is missing or malformed the page still renders, with an empty
- * report, rather than 500ing.
- */
-async function loadReport(): Promise<BrewBotReport> {
-  try {
-    const file = path.join(process.cwd(), 'content', 'brewbot', 'latest.json')
-    const raw = await fs.readFile(file, 'utf8')
-    const parsed = JSON.parse(raw) as BrewBotReport
-    if (!parsed || !Array.isArray(parsed.themes)) return EMPTY_REPORT
-    return parsed
-  } catch {
-    return EMPTY_REPORT
-  }
-}
-
-export default async function BrewBot() {
-  const report = await loadReport()
-  return <BrewBotClient report={report} />
+export default function BrewBot() {
+  const article = {'@context':'https://schema.org','@type':'Article',headline:report.stories[0].move,datePublished:report.edition,url,author:{'@type':'Organization',name:'GoodBotAI'},citation:report.stories.map(s=>s.link)}
+  return <><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(article).replace(/</g,'\\u003c')}}/><BrewBotClient report={report}/></>
 }
