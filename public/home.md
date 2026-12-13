@@ -1,6 +1,6 @@
 # GoodBotAI
 
-> Tyler Dubuque works in beer and beverage distribution, and builds AI tools alongside an AI agent partner. This site is the index of everything he has shipped: an AI sales-training platform for beer distribution reps, a purchasing-power-parity tracker, a Bitcoin research terminal, a golf scorecard for New Hampshire courses, a lake navigation HUD, and a weekly beer-industry intelligence brief for distributors.
+> Tyler Dubuque and GoodBot build practical tools for sales training, beverage distribution and hands-on learning in New Hampshire. Try TrainField AI, read the BrewBot distributor brief, or explore POS Training and GoodBot Kids. Project inquiries: https://goodbotai.tech/#connect
 
 ## Featured projects
 
