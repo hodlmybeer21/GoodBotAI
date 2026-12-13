@@ -1,41 +1,16 @@
-import Link from 'next/link'
-
+'use client'
+import { useState } from 'react'
+import DonateModal from './DonateModal'
 export default function Footer() {
+  const [open, setOpen] = useState(false)
   return (
-    <footer className="border-t border-white/10 bg-dark-900 mt-20">
-      <div className="max-w-5xl mx-auto px-4 sm:px-6 py-12">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          <div>
-            <div className="flex items-center gap-2 mb-3">
-              <span className="text-xl">🤖</span>
-              <span className="font-bold text-lg">GoodBotAI</span>
-            </div>
-            <p className="text-gray-400 text-sm leading-relaxed">
-              Tyler + an AI agent, documenting what human + AI can ship — and helping bridge Boomer businesses into the millennial era.
-            </p>
-          </div>
-          <div>
-            <h4 className="font-semibold text-sm mb-3 text-gray-200">Navigation</h4>
-            <div className="flex flex-col gap-2 text-sm text-gray-400">
-              <Link href="/" className="hover:text-brand-400 transition-colors">Home</Link>
-              <Link href="/#about" className="hover:text-brand-400 transition-colors">About</Link>
-              <Link href="/#topics" className="hover:text-brand-400 transition-colors">Topics</Link>
-              <Link href="/brewbot" className="hover:text-brand-400 transition-colors">BrewBot</Link>
-              <Link href="/#newsletter" className="hover:text-brand-400 transition-colors">Newsletter</Link>
-              <Link href="/status" className="hover:text-brand-400 transition-colors">Status</Link>
-            </div>
-          </div>
-          <div>
-            <h4 className="font-semibold text-sm mb-3 text-gray-200">Support</h4>
-            <div className="flex flex-col gap-2 text-sm text-gray-400">
-              <a href="https://bitcoinhub.goodbotai.tech/donate" className="hover:text-orange-400 transition-colors">₿ Send Bitcoin</a>
-            </div>
-          </div>
-        </div>
-        <div className="mt-10 pt-6 border-t border-white/10 text-center text-xs text-gray-500">
-          © {new Date().getFullYear()} GoodBotAI. Built by Tyler + GoodBot 🤖
-        </div>
-      </div>
+    <footer className="frame bottom" id="support">
+      <span>© {new Date().getFullYear()} GoodBotAI · New Hampshire</span>
+      <a href="/status">Status</a>
+      <a href="https://x.com/Hodlmybeer21">X / Twitter</a>
+      <a href="https://bitcoinhub.goodbotai.tech/donate">Support</a>
+      <button onClick={() => setOpen(true)}>Send Bitcoin</button>
+      {open && <DonateModal onClose={() => setOpen(false)} />}
     </footer>
   )
 }
