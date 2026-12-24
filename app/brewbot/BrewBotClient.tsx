@@ -1,7 +1,7 @@
 'use client'
 
 import Link from 'next/link'
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import DonateModal from '@/components/DonateModal'
 import { pretty, type BrewBotReport } from '@/lib/brewbot'
 
@@ -9,12 +9,33 @@ export default function BrewBotClient({ report }: { report: BrewBotReport }) {
   const [showDonate, setShowDonate] = useState(false)
 
   const {stories,edition} = report
+  const [today, setToday] = useState('')
+  useEffect(() => {
+    const eastern = new Intl.DateTimeFormat('sv-SE', { timeZone: 'America/New_York' })
+    let timer: number
+    const refresh = () => {
+      window.clearTimeout(timer)
+      setToday(eastern.format(new Date()))
+      timer = window.setTimeout(refresh, 60000 - Date.now() % 60000)
+    }
+    refresh()
+    document.addEventListener('visibilitychange', refresh)
+    return () => {
+      window.clearTimeout(timer)
+      document.removeEventListener('visibilitychange', refresh)
+    }
+  }, [])
+  // Compare calendar dates, not elapsed hours across daylight saving changes.
+  const age = (Date.parse(today) - Date.parse(edition)) / 86400000
+  let summary = `Field notes for ${pretty(edition)}.`
+  if (age >= 7) summary = `Archived edition · ${pretty(edition)}. Check current conditions before acting on these notes.`
+  else if (age >= 0) summary = `${stories.length} decisions for the week ahead. Start with the first at your next sales meeting.`
   return (
     <>
       <section className="max-w-4xl mx-auto px-5 pt-28 pb-12">
         <div className="flex justify-between gap-3 text-sm text-amber-400 font-bold"><span>BREWBOT / FIELD NOTES</span><time dateTime={edition}>{pretty(edition)}</time></div>
         <h1 className="mt-6 mb-4 text-4xl sm:text-6xl font-bold tracking-tight">The distributor brief</h1>
-        <p className="text-gray-300 text-lg">{stories.length} decisions for the week ahead. Start with the first at your next sales meeting.</p>
+        <p role="status" aria-atomic="true" className="text-gray-300 text-lg">{summary}</p>
         <div className="flex gap-4 flex-wrap my-6 text-sm"><a className="text-amber-400 underline" href="#latest-report">Read the brief ↓</a><a className="text-amber-400 underline" href="/brewbot/feed.xml">Follow via RSS ↗</a></div>
         <div id="latest-report" className="space-y-5 scroll-mt-24">
         {stories.map((s,i)=><article key={s.link} className={'rounded-2xl border p-5 sm:p-8 '+(i===0?'border-amber-500/60 bg-amber-500/5':'border-white/10 bg-dark-700')}>
